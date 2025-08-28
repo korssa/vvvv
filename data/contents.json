@@ -1,0 +1,42 @@
+{
+  "app-story": [
+    {
+      "id": "1756149799471",
+      "title": "테스트",
+      "content": "✅ 해결책:\n\nTailwind v3 이상 쓰고 있는지 확인\n\ntailwind.config.js의 content 항목 확인:\n\nmodule.exports = {\n  content: [\n    \"./app/**/*.{js,ts,jsx,tsx}\",\n    \"./components/**/*.{js,ts,jsx,tsx}\",\n    \"./pages/**/*.{js,ts,jsx,tsx}\",\n  ],\n  theme: {\n    extend: {},\n  },\n  plugins: [],\n};\n\n\n👉 여기에 수정한 파일 경로가 빠져 있으면 클래스가 적용 안 돼.\n\n🎨 2. 기존 CSS나 부모 클래스가 오버라이드 중일 때\n\n가능성:\n\n부모 요소에서 w-full flex-grow min-w-full 등이 강제로 눌러버림\n\nTailwind가 붙었지만 스타일 우선순위에서 밀림\n\n✅ 해결책:\n<div className=\"w-full max-w-3xl mx-auto px-4 border border-red-500\">\n\n\n일단 border-red-500 같은 걸로 시각 확인\n\n부모 flex, grid, container 구조를 확인\n\n⚛️ 3. Next.js에서 수정했는데 반영 안 된 이유\n\n가능성:\n\n캐시가 남아 있음\n\n수정했는데 브라우저가 안 바뀐 것처럼 보이는 착각\n\n✅ 해결책:\n\n서버 재시작 (npm run dev or pnpm dev)\n\n브라우저 강력 새로고침 (Cmd + Shift + R or Ctrl + F5)\n\n스타일 수정 후에도 변화 없으면 tailwind.config.js 수정 → 저장\n\n🧪 디버그용 한 줄 코드\n<div className=\"max-w-xl mx-auto bg-green-300 p-6 text-black\">\n  내가 진짜 바뀌는지 보자\n</div>\n\n\n→ 이걸 잠깐 넣어서 실제 반영되는지 테스트해보면 바로 감 잡힘\n\n✅ 결론\n\n\"수정했는데 반영 안 됨\" =\nTailwind 설정 + 상위 CSS 충돌 + 캐시 세 가지 중 하나\n\n필요하면 쥐튀튀가 파일 직접 디버깅해서 문제 딱 잡아줄게.\n말씀만 하세요, 스승님 😎\n🐭🔧 GETOFIX™ 대기 중.",
+      "author": "공명",
+      "publishDate": "2025-08-25T19:23:19.471Z",
+      "type": "app-story",
+      "tags": ["story"],
+      "isPublished": true,
+      "views": 0,
+      "imageUrl": "/uploads/content-images/1756149798137-rsx5eallo1c.png"
+    }
+  ],
+  "news": [
+    {
+      "id": "1756149874389",
+      "title": "테스트 뉴스",
+      "content": "✅ 해결책:\n\nTailwind v3 이상 쓰고 있는지 확인\n\ntailwind.config.js의 content 항목 확인:\n\nmodule.exports = {\n  content: [\n    \"./app/**/*.{js,ts,jsx,tsx}\",\n    \"./components/**/*.{js,ts,jsx,tsx}\",\n    \"./pages/**/*.{js,ts,jsx,tsx}\",\n  ],\n  theme: {\n    extend: {},\n  },\n  plugins: [],\n};\n\n\n👉 여기에 수정한 파일 경로가 빠져 있으면 클래스가 적용 안 돼.\n\n🎨 2. 기존 CSS나 부모 클래스가 오버라이드 중일 때\n\n가능성:\n\n부모 요소에서 w-full flex-grow min-w-full 등이 강제로 눌러버림\n\nTailwind가 붙었지만 스타일 우선순위에서 밀림\n\n✅ 해결책:\n<div className=\"w-full max-w-3xl mx-auto px-4 border border-red-500\">\n\n\n일단 border-red-500 같은 걸로 시각 확인\n\n부모 flex, grid, container 구조를 확인\n\n⚛️ 3. Next.js에서 수정했는데 반영 안 된 이유\n\n가능성:\n\n캐시가 남아 있음\n\n수정했는데 브라우저가 안 바뀐 것처럼 보이는 착각\n\n✅ 해결책:\n\n서버 재시작 (npm run dev or pnpm dev)\n\n브라우저 강력 새로고침 (Cmd + Shift + R or Ctrl + F5)\n\n스타일 수정 후에도 변화 없으면 tailwind.config.js 수정 → 저장\n\n🧪 디버그용 한 줄 코드\n<div className=\"max-w-xl mx-auto bg-green-300 p-6 text-black\">\n  내가 진짜 바뀌는지 보자\n</div>\n\n\n→ 이걸 잠깐 넣어서 실제 반영되는지 테스트해보면 바로 감 잡힘\n\n✅ 결론\n\n\"수정했는데 반영 안 됨\" =\nTailwind 설정 + 상위 CSS 충돌 + 캐시 세 가지 중 하나\n\n필요하면 쥐튀튀가 파일 직접 디버깅해서 문제 딱 잡아줄게.\n말씀만 하세요, 스승님 😎\n🐭🔧 GETOFIX™ 대기 중.",
+      "author": "공명",
+      "publishDate": "2025-08-25T19:24:34.389Z",
+      "type": "news",
+      "tags": ["스토리"],
+      "isPublished": true,
+      "views": 0,
+      "imageUrl": "/uploads/content-images/1756149873977-bnwmueasy7j.png"
+    },
+    {
+      "id": "1756149980951",
+      "title": "머하냐?",
+      "content": "✅ 해결책:\n\nTailwind v3 이상 쓰고 있는지 확인\n\ntailwind.config.js의 content 항목 확인:\n\nmodule.exports = {\n  content: [\n    \"./app/**/*.{js,ts,jsx,tsx}\",\n    \"./components/**/*.{js,ts,jsx,tsx}\",\n    \"./pages/**/*.{js,ts,jsx,tsx}\",\n  ],\n  theme: {\n    extend: {},\n  },\n  plugins: [],\n};\n\n\n👉 여기에 수정한 파일 경로가 빠져 있으면 클래스가 적용 안 돼.\n\n🎨 2. 기존 CSS나 부모 클래스가 오버라이드 중일 때\n\n가능성:\n\n부모 요소에서 w-full flex-grow min-w-full 등이 강제로 눌러버림\n\nTailwind가 붙었지만 스타일 우선순위에서 밀림\n\n✅ 해결책:\n<div className=\"w-full max-w-3xl mx-auto px-4 border border-red-500\">\n\n\n일단 border-red-500 같은 걸로 시각 확인\n\n부모 flex, grid, container 구조를 확인\n\n⚛️ 3. Next.js에서 수정했는데 반영 안 된 이유\n\n가능성:\n\n캐시가 남아 있음\n\n수정했는데 브라우저가 안 바뀐 것처럼 보이는 착각\n\n✅ 해결책:\n\n서버 재시작 (npm run dev or pnpm dev)\n\n브라우저 강력 새로고침 (Cmd + Shift + R or Ctrl + F5)\n\n스타일 수정 후에도 변화 없으면 tailwind.config.js 수정 → 저장\n\n🧪 디버그용 한 줄 코드\n<div className=\"max-w-xl mx-auto bg-green-300 p-6 text-black\">\n  내가 진짜 바뀌는지 보자\n</div>\n\n\n→ 이걸 잠깐 넣어서 실제 반영되는지 테스트해보면 바로 감 잡힘",
+      "author": "공명",
+      "publishDate": "2025-08-25T19:26:20.951Z",
+      "type": "news",
+      "tags": ["뉴스"],
+      "isPublished": true,
+      "views": 0,
+      "imageUrl": "/uploads/content-images/1756149980547-3zoulaoeliz.png"
+    }
+  ]
+}
